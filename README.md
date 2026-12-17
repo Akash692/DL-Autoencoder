@@ -44,9 +44,9 @@ Visualization and Analysis
 
 ## PROGRAM
 
-### Name: DHANUSH C
+### Name: DHANAAAKHAASH S.T
 
-### Register Number:212224040066
+### Register Number:212224240032
 
 ```python
 import torch
